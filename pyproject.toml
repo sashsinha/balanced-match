@@ -40,7 +40,7 @@ requires = ["uv_build>=0.14.0,<0.15"]
 build-backend = "uv_build"
 
 [tool.uv.build-backend]
-source-include = ["tests/**"]
+source-include = ["CHANGELOG.md", "tests/**"]
 
 [dependency-groups]
 dev = [

@@ -13,6 +13,7 @@ from pathlib import Path
 
 PACKAGE_FILES = {"__init__.py", "_core.py", "py.typed"}
 SDIST_FILES = {
+    "CHANGELOG.md",
     "LICENSE",
     "PKG-INFO",
     "README.md",
