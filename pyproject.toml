@@ -85,13 +85,14 @@ select = [
 convention = "google"
 
 [tool.ruff.lint.per-file-ignores]
-"tests/**" = ["D", "PLR2004", "S101"]
+"tests/**" = ["D", "PLR2004", "S101", "S311"]
+"benchmarks/**" = ["D", "S"]
 ".github/scripts/**" = ["D103", "S101"]
 
 [tool.mypy]
 python_version = "3.11"
 strict = true
-files = ["src", "tests", ".github/scripts"]
+files = ["src", "tests", "benchmarks", ".github/scripts"]
 
 [tool.pytest.ini_options]
 minversion = "9.0"
