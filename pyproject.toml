@@ -39,6 +39,9 @@ Changelog = "https://github.com/sashsinha/balanced-match/blob/main/CHANGELOG.md"
 requires = ["uv_build>=0.14.0,<0.15"]
 build-backend = "uv_build"
 
+[tool.uv.build-backend]
+source-include = ["tests/**"]
+
 [dependency-groups]
 dev = [
     "hypothesis>=6.177.1",
@@ -83,11 +86,12 @@ convention = "google"
 
 [tool.ruff.lint.per-file-ignores]
 "tests/**" = ["D", "PLR2004", "S101"]
+".github/scripts/**" = ["D103", "S101"]
 
 [tool.mypy]
 python_version = "3.11"
 strict = true
-files = ["src"]
+files = ["src", "tests", ".github/scripts"]
 
 [tool.pytest.ini_options]
 minversion = "9.0"
