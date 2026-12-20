@@ -1,2 +1,1 @@
-def hello() -> str:
-    return "Hello from balanced-match!"
+"""Find the first balanced pair of delimiters in a string."""
